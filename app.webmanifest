@@ -1,0 +1,5 @@
+{
+  "name": "Fall Up: Dream City", "short_name": "Dream City", "description": "The city folds into the sky. Dodge the dragon, hit the ramp and fall up into 25 worlds.",
+  "id": "/dream-city/", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#000000", "theme_color": "#000000", "categories": ["games"],
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }, { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" }]
+}
